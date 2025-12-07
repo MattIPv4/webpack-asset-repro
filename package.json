@@ -1,0 +1,10 @@
+{
+  "name": "webpack-asset-repro",
+  "type": "module",
+  "scripts": {
+    "build": "webpack"
+  },
+  "devDependencies": {
+    "webpack-cli": "^6.0.1"
+  }
+}
